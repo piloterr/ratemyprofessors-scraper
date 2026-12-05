@@ -287,10 +287,10 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].ratings_count` | integer |  |
 | `results[].would_take_again_percent` | integer |  |
 | `pagination` | object |  |
-| `pagination.next` | object |  |
+| `pagination.next` | null |  |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
-| `pagination.total_pages` | object |  |
+| `pagination.total_pages` | null |  |
 | `pagination.total_results` | integer |  |
 
 ## Code examples in other languages
