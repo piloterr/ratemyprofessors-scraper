@@ -15,8 +15,8 @@ Use it for brand monitoring, social listening, influencer research, ad intellige
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Rate My Professors Professor API](#rate-my-professors-professor-api) | `/v2/ratemyprofessors/professor` | 2 | Read one Rate My Professors profile, including difficulty and would-take-again when the page shows them. |
-| [Rate My Professors Search API](#rate-my-professors-search-api) | `/v2/ratemyprofessors/search` | 2 | Search Rate My Professors by name. Cards include school, department, difficulty, and would-take-again when the card shows them. |
+| [Rate My Professors Professor API](#rate-my-professors-professor-api) | `/v2/ratemyprofessors/professor` | 200 | Read one Rate My Professors profile, including difficulty and would-take-again when the page shows them. |
+| [Rate My Professors Search API](#rate-my-professors-search-api) | `/v2/ratemyprofessors/search` | 200 | Search Rate My Professors by name. Cards include school, department, difficulty, and would-take-again when the card shows them. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one Rate My Professors profile, including difficulty and would-take-again when the page shows them.
 
-`GET | POST https://api.piloterr.com/v2/ratemyprofessors/professor` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/ratemyprofessors/professor` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -164,7 +164,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Rate My Professors by name. Cards include school, department, difficulty, and would-take-again when the card shows them.
 
-`GET | POST https://api.piloterr.com/v2/ratemyprofessors/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/ratemyprofessors/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -335,7 +335,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/ratemyprofessors/professor` **2**, `/v2/ratemyprofessors/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/ratemyprofessors/professor` **200**, `/v2/ratemyprofessors/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Rate My Professors API return?
 
